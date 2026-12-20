@@ -386,7 +386,7 @@ nav.specialty-menu,
   display:grid;
   grid-template-columns:1fr minmax(0,360px) 1fr;
   align-items:center;
-  background:#6998B0!important;
+  background:#6792AC!important;
 }
 .cn-top .cn-toggle{justify-self:start}
 .cn-top .logo{
