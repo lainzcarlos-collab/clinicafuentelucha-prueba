@@ -1,0 +1,15 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/fisioterapeuta-alcobendas", "destination": "/fisioterapeuta-alcobendas.html" },
+    { "source": "/psicologo-alcobendas", "destination": "/psicologo-alcobendas.html" },
+    { "source": "/medicina-estetica-alcobendas", "destination": "/medicina-estetica-alcobendas.html" },
+    { "source": "/pediatra-alcobendas", "destination": "/pediatra-alcobendas.html" },
+    { "source": "/enfermeria-estetica-alcobendas", "destination": "/enfermeria-estetica-alcobendas.html" },
+    { "source": "/extraccion-sangre-alcobendas", "destination": "/extraccion-sangre-alcobendas.html" },
+    { "source": "/aviso-legal", "destination": "/aviso-legal.html" },
+    { "source": "/privacidad", "destination": "/privacidad.html" },
+    { "source": "/cookies", "destination": "/cookies.html" }
+  ]
+}
